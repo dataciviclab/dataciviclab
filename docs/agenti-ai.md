@@ -53,12 +53,22 @@ Per chi lavora sui repo (non solo in chat):
 
 | Server | Repo | Ruolo |
 |---|---|---|
-| `toolkit` | [toolkit](https://github.com/dataciviclab/toolkit) | Pipeline locale: contratti, SQL su raw/clean/mart del workspace, run |
-| `source-observatory` | [source-observatory](https://github.com/dataciviclab/source-observatory) | Scouting fonti, probe URL, inventory |
 | `legal-graph` | [legal-graph](https://github.com/dataciviclab/legal-graph) | Grafo del diritto italiano interrogabile |
 
+La **pipeline locale** non passa da un server MCP: si usa la CLI.
+
+| Attività | Comando |
+|---|---|
+| SQL/schema/preview su raw/clean/mart | `toolkit inspect config` |
+| run history e contratti | `toolkit inspect runs`, `toolkit contract` |
+| probe/CKAN/link da URL | `toolkit scout <url>` |
+| artifact Source Observatory | `so-source search\|check\|report\|dashboard` |
+
+I server `toolkit` e `source-observatory` sono **deprecati** dal 2026-12-05 e
+saranno rimossi il 2026-12-19.
+
 Routing: **pubblicato/org-wide/partecipazione → `dataciviclab`**;
-**workspace locale/pipeline → `toolkit`**; **fonti → `source-observatory`**.
+**pipeline e fonti in locale → CLI**.
 
 ## Regole (valgono anche per gli agenti)
 

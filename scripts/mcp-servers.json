@@ -1,15 +1,5 @@
 {
   "mcpServers": {
-    "toolkit": {
-      "description": "Comandi CLI + diagnostica pipeline",
-      "command": "__WORKSPACE__/.venv/bin/python",
-      "args": ["-m", "toolkit.mcp.server"]
-    },
-    "source-observatory": {
-      "description": "Scouting fonti, probe URL, inventory",
-      "command": "__WORKSPACE__/.venv/bin/source-observatory-mcp",
-      "timeout": 30000
-    },
     "dataciviclab": {
       "description": "Contesto, discussion e dati pubblici del Lab (dcl-mcp)",
       "command": "__WORKSPACE__/.venv/bin/dcl-mcp",

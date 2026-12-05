@@ -147,10 +147,12 @@ make mcp
 ```
 
 Genera `.mcp.json` dalla root del workspace dal template hub
-(`scripts/mcp-servers.json`): server unico **`dataciviclab`**
-([dcl-mcp](https://github.com/dataciviclab/dcl-mcp)) + toolkit, SO,
-legal-graph. Per OpenCode: copia il contenuto in `opencode.json` → `mcp`
-(o usa `_local/mcp/run-with-env.sh` se presente).
+(`scripts/mcp-servers.json`): server **`dataciviclab`**
+([dcl-mcp](https://github.com/dataciviclab/dcl-mcp)) per contesto, dati
+pubblicati e discussions. La pipeline locale si usa dalla CLI (`toolkit`,
+`so-source`), non da un server MCP: i server `toolkit` e `source-observatory`
+sono deprecati (rimozione 2026-12-19). Per OpenCode: copia il contenuto in
+`opencode.json` → `mcp` (o usa `_local/mcp/run-with-env.sh` se presente).
 
 Cosa fa ogni server e come configurarlo al di fuori del workspace:
 [Agenti AI nel Lab](/docs/agenti-ai/).
