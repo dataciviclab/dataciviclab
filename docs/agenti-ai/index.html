@@ -69,6 +69,8 @@ lettura). Il resto funziona senza token.</p>
 
 
 
+<table><thead><tr><th>Server</th><th>Repo</th><th>Ruolo</th></tr></thead><tbody><tr><td><code>legal-graph</code></td><td><a href="https://github.com/dataciviclab/legal-graph">legal-graph</a></td><td>Grafo del diritto italiano interrogabile</td></tr></tbody></table>
+<p>La <strong>pipeline locale</strong> non passa da un server MCP: si usa la CLI.</p>
 
 
 
@@ -79,9 +81,26 @@ lettura). Il resto funziona senza token.</p>
 
 
 
-<table><thead><tr><th>Server</th><th>Repo</th><th>Ruolo</th></tr></thead><tbody><tr><td><code>toolkit</code></td><td><a href="https://github.com/dataciviclab/toolkit">toolkit</a></td><td>Pipeline locale: contratti, SQL su raw/clean/mart del workspace, run</td></tr><tr><td><code>source-observatory</code></td><td><a href="https://github.com/dataciviclab/source-observatory">source-observatory</a></td><td>Scouting fonti, probe URL, inventory</td></tr><tr><td><code>legal-graph</code></td><td><a href="https://github.com/dataciviclab/legal-graph">legal-graph</a></td><td>Grafo del diritto italiano interrogabile</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Attività</th><th>Comando</th></tr></thead><tbody><tr><td>SQL/schema/preview su raw/clean/mart</td><td><code>toolkit inspect config</code></td></tr><tr><td>run history e contratti</td><td><code>toolkit inspect runs</code>, <code>toolkit contract</code></td></tr><tr><td>probe/CKAN/link da URL</td><td><code>toolkit scout &#x3C;url></code></td></tr><tr><td>artifact Source Observatory</td><td><code>so-source search|check|report|dashboard</code></td></tr></tbody></table>
+<p>I server <code>toolkit</code> e <code>source-observatory</code> sono <strong>deprecati</strong> dal 2026-12-05 e
+saranno rimossi il 2026-12-19.</p>
 <p>Routing: <strong>pubblicato/org-wide/partecipazione → <code>dataciviclab</code></strong>;
-<strong>workspace locale/pipeline → <code>toolkit</code></strong>; <strong>fonti → <code>source-observatory</code></strong>.</p>
+<strong>pipeline e fonti in locale → CLI</strong>.</p>
 <h2 id="regole-valgono-anche-per-gli-agenti">Regole (valgono anche per gli agenti)</h2>
 <p>Gli agenti operano con le stesse regole delle persone:</p>
 <ul>

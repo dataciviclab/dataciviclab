@@ -169,10 +169,12 @@ guidati dai path reali del workspace (<code>ws.py print-paths</code>).</p>
 <h3 id="mcp-agenti-ai">MCP (agenti AI)</h3>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">make</span><span style="color:#9ECBFF"> mcp</span></span></code></pre>
 <p>Genera <code>.mcp.json</code> dalla root del workspace dal template hub
-(<code>scripts/mcp-servers.json</code>): server unico <strong><code>dataciviclab</code></strong>
-(<a href="https://github.com/dataciviclab/dcl-mcp">dcl-mcp</a>) + toolkit, SO,
-legal-graph. Per OpenCode: copia il contenuto in <code>opencode.json</code> → <code>mcp</code>
-(o usa <code>_local/mcp/run-with-env.sh</code> se presente).</p>
+(<code>scripts/mcp-servers.json</code>): server <strong><code>dataciviclab</code></strong>
+(<a href="https://github.com/dataciviclab/dcl-mcp">dcl-mcp</a>) per contesto, dati
+pubblicati e discussions. La pipeline locale si usa dalla CLI (<code>toolkit</code>,
+<code>so-source</code>), non da un server MCP: i server <code>toolkit</code> e <code>source-observatory</code>
+sono deprecati (rimozione 2026-12-19). Per OpenCode: copia il contenuto in
+<code>opencode.json</code> → <code>mcp</code> (o usa <code>_local/mcp/run-with-env.sh</code> se presente).</p>
 <p>Cosa fa ogni server e come configurarlo al di fuori del workspace:
 <a href="/docs/agenti-ai/">Agenti AI nel Lab</a>.</p>
 <h3 id="un-progetto-dati-in-più">Un progetto dati in più</h3>
