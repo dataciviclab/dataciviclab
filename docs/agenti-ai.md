@@ -13,17 +13,18 @@ la stessa infrastruttura che usiamo internamente è pubblica.
 ## Il server per partecipare: `dataciviclab`
 
 Il server unico del Lab ([dcl-mcp](https://github.com/dataciviclab/dcl-mcp))
-espone 11 tool in tre famiglie:
+espone 12 tool in tre famiglie:
 
 | Famiglia | Tool | Cosa permette |
 |---|---|---|
-| **Contesto** | `session_bootstrap`, `lab_map`, `find`, `explore`, `workspace_triage` | Orientamento, ricerca dataset/analisi, card con schema e path, stato del Lab |
+| **Contesto** | `session_bootstrap`, `lab_map`, `find`, `explore`, `join_suggestions(slug)`, `workspace_triage` | Orientamento, ricerca dataset/analisi/mart, card con schema, path e metadati, dataset joinabili, stato del Lab |
 | **Discussioni** | `github_list_discussions(query=…)`, `github_get_discussion(include_comments=True)`, `github_create_discussion`, categorie | Leggere e partecipare alle Discussion su GitHub |
 | **Dati pubblici** | `gcs_query(slug, sql, layer=)` | SELECT read-only (anche CTE) sui parquet clean/mart dei bucket pubblici |
 
-Con questo solo server un agente può: trovare un dataset rilevante
-(`find` → `explore`), verificarlo con una query SQL (`gcs_query`) e
-aprire o rispondere a una discussione (`github_*`) — senza clonare nulla.
+Con questo solo server un agente può: trovare un dataset o un mart rilevante
+(`find`, anche con `type="mart"` → `explore`), verificarlo con una query SQL
+(`gcs_query`) e aprire o rispondere a una discussione (`github_*`) — senza
+clonare nulla.
 
 ## Installazione
 
