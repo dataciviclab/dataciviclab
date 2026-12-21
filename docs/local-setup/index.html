@@ -171,10 +171,11 @@ guidati dai path reali del workspace (<code>ws.py print-paths</code>).</p>
 <p>Genera <code>.mcp.json</code> dalla root del workspace dal template hub
 (<code>scripts/mcp-servers.json</code>): server <strong><code>dataciviclab</code></strong>
 (<a href="https://github.com/dataciviclab/dcl-mcp">dcl-mcp</a>) per contesto, dati
-pubblicati e discussions. La pipeline locale si usa dalla CLI (<code>toolkit</code>,
-<code>so-source</code>), non da un server MCP: i server <code>toolkit</code> e <code>source-observatory</code>
-sono deprecati (rimozione 2026-12-19). Per OpenCode: copia il contenuto in
-<code>opencode.json</code> → <code>mcp</code> (o usa <code>_local/mcp/run-with-env.sh</code> se presente).</p>
+pubblicati e discussions, più i server generici <code>github</code> e <code>fetch</code>. La
+pipeline locale si usa dalla CLI (<code>toolkit</code>, <code>so-source</code>), non da un server
+MCP: i server <code>toolkit</code> e <code>source-observatory</code> sono stati rimossi il
+2026-12-19. Per OpenCode: copia il contenuto in <code>opencode.json</code> → <code>mcp</code> (o
+usa <code>_local/mcp/run-with-env.sh</code> se presente).</p>
 <p>Cosa fa ogni server e come configurarlo al di fuori del workspace:
 <a href="/docs/agenti-ai/">Agenti AI nel Lab</a>.</p>
 <h3 id="un-progetto-dati-in-più">Un progetto dati in più</h3>

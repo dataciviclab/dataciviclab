@@ -9,7 +9,7 @@ DataCivicLab
 la stessa infrastruttura che usiamo internamente è pubblica.</p>
 <h2 id="il-server-per-partecipare-dataciviclab">Il server per partecipare: <code>dataciviclab</code></h2>
 <p>Il server unico del Lab (<a href="https://github.com/dataciviclab/dcl-mcp">dcl-mcp</a>)
-espone 11 tool in tre famiglie:</p>
+espone 12 tool in tre famiglie:</p>
 
 
 
@@ -35,10 +35,11 @@ espone 11 tool in tre famiglie:</p>
 
 
 
-<table><thead><tr><th>Famiglia</th><th>Tool</th><th>Cosa permette</th></tr></thead><tbody><tr><td><strong>Contesto</strong></td><td><code>session_bootstrap</code>, <code>lab_map</code>, <code>find</code>, <code>explore</code>, <code>workspace_triage</code></td><td>Orientamento, ricerca dataset/analisi, card con schema e path, stato del Lab</td></tr><tr><td><strong>Discussioni</strong></td><td><code>github_list_discussions(query=…)</code>, <code>github_get_discussion(include_comments=True)</code>, <code>github_create_discussion</code>, categorie</td><td>Leggere e partecipare alle Discussion su GitHub</td></tr><tr><td><strong>Dati pubblici</strong></td><td><code>gcs_query(slug, sql, layer=)</code></td><td>SELECT read-only (anche CTE) sui parquet clean/mart dei bucket pubblici</td></tr></tbody></table>
-<p>Con questo solo server un agente può: trovare un dataset rilevante
-(<code>find</code> → <code>explore</code>), verificarlo con una query SQL (<code>gcs_query</code>) e
-aprire o rispondere a una discussione (<code>github_*</code>) — senza clonare nulla.</p>
+<table><thead><tr><th>Famiglia</th><th>Tool</th><th>Cosa permette</th></tr></thead><tbody><tr><td><strong>Contesto</strong></td><td><code>session_bootstrap</code>, <code>lab_map</code>, <code>find</code>, <code>explore</code>, <code>join_suggestions(slug)</code>, <code>workspace_triage</code></td><td>Orientamento, ricerca dataset/analisi/mart, card con schema, path e metadati, dataset joinabili, stato del Lab</td></tr><tr><td><strong>Discussioni</strong></td><td><code>github_list_discussions(query=…)</code>, <code>github_get_discussion(include_comments=True)</code>, <code>github_create_discussion</code>, categorie</td><td>Leggere e partecipare alle Discussion su GitHub</td></tr><tr><td><strong>Dati pubblici</strong></td><td><code>gcs_query(slug, sql, layer=)</code></td><td>SELECT read-only (anche CTE) sui parquet clean/mart dei bucket pubblici</td></tr></tbody></table>
+<p>Con questo solo server un agente può: trovare un dataset o un mart rilevante
+(<code>find</code>, anche con <code>type="mart"</code> → <code>explore</code>), verificarlo con una query SQL
+(<code>gcs_query</code>) e aprire o rispondere a una discussione (<code>github_*</code>) — senza
+clonare nulla.</p>
 <h2 id="installazione">Installazione</h2>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> "lab-connectors[mcp,duckdb] @ git+https://github.com/dataciviclab/lab-connectors.git"</span></span>
 <span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> "dcl-mcp @ git+https://github.com/dataciviclab/dcl-mcp.git"</span></span></code></pre>
@@ -97,8 +98,9 @@ lettura). Il resto funziona senza token.</p>
 
 
 <table><thead><tr><th>Attività</th><th>Comando</th></tr></thead><tbody><tr><td>SQL/schema/preview su raw/clean/mart</td><td><code>toolkit inspect config</code></td></tr><tr><td>run history e contratti</td><td><code>toolkit inspect runs</code>, <code>toolkit contract</code></td></tr><tr><td>probe/CKAN/link da URL</td><td><code>toolkit scout &#x3C;url></code></td></tr><tr><td>artifact Source Observatory</td><td><code>so-source search|check|report|dashboard</code></td></tr></tbody></table>
-<p>I server <code>toolkit</code> e <code>source-observatory</code> sono <strong>deprecati</strong> dal 2026-12-05 e
-saranno rimossi il 2026-12-19.</p>
+<p>I server MCP <code>toolkit</code> e <code>source-observatory</code>, deprecati dal 2026-12-05, sono
+stati <strong>rimossi</strong> il 2026-12-19: le stesse attività si fanno con i comandi
+della tabella.</p>
 <p>Routing: <strong>pubblicato/org-wide/partecipazione → <code>dataciviclab</code></strong>;
 <strong>pipeline e fonti in locale → CLI</strong>.</p>
 <h2 id="regole-valgono-anche-per-gli-agenti">Regole (valgono anche per gli agenti)</h2>
