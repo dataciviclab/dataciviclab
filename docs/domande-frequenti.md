@@ -37,22 +37,36 @@ fonte pubblica che potrebbe servire. Il team la prende in carico.
 - **Issue** — task concreto e assegnabile. Si apre quando una discussione è matura
   e serve un'azione specifica (aprire un intake, lavorare su un progetto, fixare un bug).
 
-## Come deciso cosa fare?
+## Come decidiamo cosa fare?
 
 Le priorità le tiene il maintainer, ma le idee nascono in pubblico (Discussion).
 La regola è: trasparenza e traccia su GitHub. Nessuna decisione importante si
 prende in privato.
 
-## Posso usare i dataset del Lab per mio progetto?
+## Posso usare i dataset del Lab per un mio progetto?
 
-Tutti i dataset pubblicati sono sotto licenza aperta (vedi `LICENSE` della repo).
-Puoi scaricarli, analizzarli, usarli in articoli o visualizzazioni. Se lo fai,
-citare la fonte originale e il Lab è apprezzato ma non obbligatorio.
+Sì, nei limiti della licenza di ogni fonte. Ogni dataset deriva da una fonte
+pubblica con la propria licenza, che può essere in uno di tre stati:
+
+- **verificata** dal Lab;
+- **dichiarata ma non verificata**: indicata nei metadati della fonte, ma non
+  ancora controllata dal Lab;
+- **non dichiarata**: nessuna licenza registrata.
+
+Oggi le schede dei dataset riportano la licenza come «dichiarata, non
+verificata» quando è presente nei metadati e come «non dichiarata» quando
+manca. Finché la licenza non è verificata, prima di riusare o ridistribuire i
+dati controllala direttamente sulla fonte originale. In ogni caso cita la fonte
+quando la licenza lo richiede.
+
+Il codice e la documentazione di ogni repository del Lab seguono la licenza
+indicata nel suo file `LICENSE`, che non copre i dati delle fonti. Citare anche
+il Lab è apprezzato.
 
 ## I dati sono aggiornati?
 
 Dipende dalla fonte. I dataset periodici vengono ri-eseguiti alla cadenza della
-fonte (annuale, mensile, ecc.). Lo stato aggiornamento è visibile nel catalogo
+fonte (annuale, mensile, ecc.). Lo stato di aggiornamento è visibile nel catalogo
 [data-explorer](https://dataciviclab.github.io/data-explorer/).
 
 ## Perché alcuni dataset hanno anni che sembrano vecchi?
@@ -81,7 +95,7 @@ su fenomeni misurabili, non su casi singoli non verificabili. Se la domanda
 è "Quanto ha speso il mio comune in X?", servono dati pubblici che coprano
 tutti i comuni — non possiamo fare richieste FOIA o ricerche ad hoc.
 
-## Come mantieni il Lab?
+## Come si sostiene il Lab?
 
 DataCivicLab è un progetto volontario, senza finanziamenti. Il tempo è quello
 che i contributori riescono a dedicare. Per questo lavoriamo a rilascio
